@@ -1,6 +1,6 @@
 cask "typeseer" do
-  version "1.7.10"
-  sha256 "6212bcf97efc9a40c54dedf76e474eedbe340c191ac36ce2906ada1a0332fe66"
+  version "1.8.0"
+  sha256 "eaf36dcd2f669daa1025f7473b86530dd8d8ba958db4d9721af50c337d09d94e"
 
   url "https://typeseer.com/downloads/TypeSeer-#{version}.dmg"
   name "TypeSeer"
